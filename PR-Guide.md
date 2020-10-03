@@ -6,9 +6,33 @@ I request you to follow the steps before start working on the issues
 1. Put a comment like "Please assign this issue to me"
 2. Wait to get it assigned to you.
 3. Start working
-4. Create a Pull Request mentioning the issue.
+4. Create a Pull Request to the `development` branch of this repository, mentioning the issue.
 
 It will be easier to keep track of the contributions.
+
+# Before you start
+Please follow the below steps for your contribution:
+1. Clone the repository
+```bash
+git clone git@github.com:OffPe/react-covid19-stats.git
+```
+2. Change the working directory
+```bash
+cd react-covid19-stats
+```
+3. Change branch
+```bash
+git checkout development
+```
+4. Install dependencies
+```bash
+npm install
+```
+5. Run the app
+```bash
+npm start
+```
+If everything looks good then start making your changes.
 
 # Add yourself as a contributor in the README
 Only for those who have contributed to this project. PRs of real contributors will be accepted only.
